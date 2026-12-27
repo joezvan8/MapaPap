@@ -50,17 +50,12 @@ export default function ReturnBar() {
     // useEffect returns a sliced list of the data returned from the search
     useEffect(() => {
 
-        let ignore = false;
         if (!data || data.length === 0) return;
 
         Promise.all(data?.slice(0, 5).map(place => saveBackend(place.display_name)) ?? [])
-            .then(() => {
-                if (!ignore) setRefreshKey(prev => prev + 1)
-            })
             .catch((error) => {
-                if (!ignore) console.error('Failed to save search results:', error);
+                console.error('Failed to save search results:', error);
             });
-        return () => { ignore = true }
     }, [data])
 
 
@@ -74,10 +69,6 @@ export default function ReturnBar() {
                             {data?.slice(0, 5).map(place => (
                                 <div key={place.place_id}>
                                     {place.display_name}</div>))}
-
-                            {/* Returns the results stored in backend */}
-                            {/*backendData?.map((item) => (
-                                <div key={item.id}>{item.location}</div>))*/}
                         </>
                 }
         </div>
