@@ -32,6 +32,7 @@ export default function ReturnBar() {
 
     const [refreshKey, setRefreshKey] = useState(0)
 
+    /*
     // useEffect gets the backend data from the search result
     useEffect(() => {
         let ignore = false;
@@ -44,6 +45,7 @@ export default function ReturnBar() {
              });
         return () => { ignore = true; }
     }, [refreshKey])
+    */
 
     // useEffect returns a sliced list of the data returned from the search
     useEffect(() => {
@@ -74,8 +76,8 @@ export default function ReturnBar() {
                                     {place.display_name}</div>))}
 
                             {/* Returns the results stored in backend */}
-                            {backendData?.map((item) => (
-                                <div key={item.id}>{item.location}</div>))}
+                            {/*backendData?.map((item) => (
+                                <div key={item.id}>{item.location}</div>))*/}
                         </>
                 }
         </div>

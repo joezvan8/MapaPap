@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 
 
 const useFetch = <T>(url: URL | string): [ T | undefined, boolean] => {
+    console.log("submitted")
     const [loading, setLoading] = useState<boolean>(true)
     const [data, setData] = useState<T | undefined>();
 
