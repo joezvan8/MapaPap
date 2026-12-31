@@ -1,24 +1,17 @@
 # MapaPap
 
 ## Description
-MapaPap is a simple project by your favorite 
-WizVan duo to test using React and building
-full stack applications. 
+MapaPap is a full stack app by your favorite 
+WizVan duo to test using React and Python together for building apps. 
 
 
 ## Features
-MapaPap currently has to be run locally.
-Backend features unavailable as they require API key & injection (dotenvx run -- python app.py).
-It allows for searching for places using 
-keyword search and then returning the results
-on screen. For the purpose of demonstrating the 
-backend side, any result stored in the database 
-are also concatenated.
+MapaPap allows for searching for places using 
+keyword search and then returning the results. It also consists of a backend server that stores past search results, though this is not publicly visible.
 
 
-## Installation
-Inside a terminal, run the following: git clone https://github.com/joezvan8/MapaPap cd backend pip install requirements.txt python3 app.py cd ../frontend npm install npm run dev
-<br>***NOTE*** Skip running app.py as this will likely not work locally
+## How to run
+[MapaPap](https://mapapap-frontend.onrender.com/) is currently hosted live (Click on the hyperlink to get there) 
 
 
 ## Requirements
